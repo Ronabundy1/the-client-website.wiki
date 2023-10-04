@@ -17,12 +17,6 @@ Schetsen: foto eronder
 Breakdownschets: foto eronder
 
 
-ux-Design: foto eronder
-
-<img width="174" alt="u Design" src="https://github.com/Ronabundy1/the-client-website/assets/118179932/68eda766-cae0-4359-8c27-49bd226cbb6f">
-
-
-
 We hebben kennis gemaakt met onze opdrachtgever van B-rain: Mees van milliger.
 
 Daarna was het de bedoeling om user story's op te zetten en ideeën te schetsen voor de website.
