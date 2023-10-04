@@ -1,1 +1,12 @@
-....
+Na de analysefase ben ik begonnen met het maken van schetsen, Het was mijn bedoeling om 8 verschillende schetsen te ontwerpen met doel te gebruiken tot mijn uiteindelijk eindontwerp. Wat ik hierdoor leer is dat ik me beter kan visualiseren hoe het ontwerp er in werkelijk uit gaat zien 
+
+Foto hieronder:........
+
+
+Na het maken van alle 8 schetsvarianten, heb ik een breakdownschets gemaakt van met daarin de elementen die ik ga gebruiken en nodig hebt voor mijn webpage. IK ga een navigatiebar gebruiken dat is ook vermeld in de user story's, Paragrafen(p) Display: Grid,
+
+
+foto hieronder:......
+
+
+Ux Design
