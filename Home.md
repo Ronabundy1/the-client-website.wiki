@@ -14,4 +14,4 @@ In deze wiki laat ik werkwijze zien en ons werkproces. Klik hieronder op de link
 
 [5. Testen ✅]
 
-[Reflectie 🤔]
+[Reflecting 🤔]
