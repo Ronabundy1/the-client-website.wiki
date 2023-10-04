@@ -1,4 +1,4 @@
-Na de analysefase ben ik begonnen met het maken van schetsen, Het was mijn bedoeling om 8 verschillende schetsen te ontwerpen met doel te gebruiken tot mijn uiteindelijk eindontwerp. Wat ik hierdoor leer is dat ik me beter kan visualiseren hoe het ontwerp er in werkelijk uit gaat zien 
+Na de analysefase ben ik begonnen met het maken van schetsen, Het was mijn bedoeling om 8 verschillende schetsen te ontwerpen met doel te gebruiken tot mijn uiteindelijk eindontwerp. Wat ik hierdoor leer is dat ik me beter kan visualiseren hoe het ontwerp er in werkelijk uit gaat zien. er blijkt ok dat bij het maken van iedere schets je altijd op een beter idee uitkomt ( Voor mij tenminste) 
 
 Foto hieronder:........
 
@@ -9,4 +9,4 @@ Na het maken van alle 8 schetsvarianten, heb ik een breakdownschets gemaakt van 
 foto hieronder:......
 
 
-Ux Design
+Ux Design foto hieronder......
