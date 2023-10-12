@@ -22,9 +22,7 @@ We hebben kennis gemaakt met onze opdrachtgever van B-rain: Mees van milliger.
 Daarna was het de bedoeling om user story's op te zetten en ideeën te schetsen voor de website.
 
 
-**Week 2**
 
 
-**Week 3**
 
 
