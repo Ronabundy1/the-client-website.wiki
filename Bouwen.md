@@ -2,7 +2,7 @@
 
 Navigatiemenu
 
-Voor de implementatie van het navigatiemenu op onze webpagina heb ik gebruikgemaakt van HTML en het Bootstrap CSS-framework. hier is de gebruikte code/ manier die ik heb gebruikt: 
+
 
 
 
